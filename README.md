@@ -7,7 +7,7 @@ anfitriones (por ejemplo TinyInstaller o Rich) aportan la ventana, el reloj y
 las acciones propias.
 
 Ohya-Int unifica en una sola biblioteca la lógica que antes estaba duplicada en
-los parsers del instalador y de Rich, y amplía el lenguaje para que ambos
+los parsers de TinyInstaller y de Rich, y amplía el lenguaje para que ambos
 programas compartan la misma sintaxis sin renunciar a sus acciones propias. Es
 una crate autónoma: no depende de los repositorios del instalador ni de Rich.
 
