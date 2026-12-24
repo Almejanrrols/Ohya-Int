@@ -3,7 +3,7 @@
 Base común en Rust del lenguaje declarativo **Ohya**: parser, validación, modelo
 de datos, registro de acciones personalizadas e intérprete dirigido por eventos.
 No incluye interfaz gráfica ni ejecuta operaciones del sistema; los programas
-anfitriones (por ejemplo el instalador o Rich) aportan la ventana, el reloj y
+anfitriones (por ejemplo TinyInstaller o Rich) aportan la ventana, el reloj y
 las acciones propias.
 
 Ohya-Int unifica en una sola biblioteca la lógica que antes estaba duplicada en
