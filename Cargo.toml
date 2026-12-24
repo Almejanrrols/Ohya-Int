@@ -1,0 +1,19 @@
+[package]
+name = "ohya-int"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.77"
+description = "Intérprete base del lenguaje declarativo Ohya: interfaz y acciones sin interfaz gráfica."
+license = "MIT"
+publish = false
+
+[lib]
+name = "ohya_int"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
